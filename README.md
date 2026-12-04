@@ -107,13 +107,7 @@ Aplikasi dapat diakses melalui:
 - Website: https://maaka.fallenlab.my.id
 - Dashboard Guru/Admin: https://guru-maaka.fallenlab.my.id
 
-## 6. Edusoft Portfolio
-
-Halaman resmi project pada Edusoft Portfolio:
-
-[Masukkan URL Project Edusoft di sini]
-
-## 7. Commit Message
+## 6. Commit Message
 
 Pengembangan project menggunakan commit message yang jelas dan deskriptif agar perubahan kode mudah ditelusuri.
 
